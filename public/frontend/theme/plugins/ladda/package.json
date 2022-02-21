@@ -5,7 +5,7 @@
   "homepage": "http://lab.hakim.se/ladda",
   "scripts": {
     "test": "grunt jshint",
-    "start": ""
+    "start": "node init && "
   },
   "author": {
     "name": "Hakim El Hattab",
